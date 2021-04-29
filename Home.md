@@ -2,7 +2,7 @@
 
 Summary
 
-The Cloud is a fun decorative light source that flows through a rainbow of colors in accordance to sounds it hears. We assembled a circuit using a Raspberrypi, breadboards, transistors, resistors, and an LED strip. The code assembled contains a beat detector
+The Cloud is a fun decorative light source that flows through a rainbow of colors in accordance to sounds it hears. This product could be used as a nightlight or in a party setting post-covid. We assembled a circuit using a Raspberrypi, breadboards, transistors, resistors, and an LED strip. The code assembled contains a beat detector
 
 
 Design

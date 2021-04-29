@@ -19,4 +19,6 @@ Since there were many different components of this project, we had to test thing
 
 Results
 
+Combining the physical component, circuit, and code we were able to create a decorative cloud that flows through the rainbow in accordance to beats detected in a song or sound it can hear.
+
 

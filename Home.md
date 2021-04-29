@@ -6,10 +6,10 @@ The Cloud is a fun decorative light source that flows through a rainbow of color
 
 
 Design
-For our project, we used a RaspberryPi 3, Arduino Breadboard, an LED light strip, 3 transistor and 3 resistors. We also used a microphone plugged into the RaspberryPi to pull in the audio. The image show how we set up our circuit, connecting the Arduino Breadboard to the RaspberryPi and the LED lightstrip. For future projects utilizing this setup and code, changes could be made using other functions to make the lights flash rather than having the lights flow through the rainbow. 
+> For our project, we used a RaspberryPi 3, Arduino Breadboard, an LED light strip, 3 transistor and 3 resistors. We also used a microphone plugged into the RaspberryPi to pull in the audio. The image show how we set up our circuit, connecting the Arduino Breadboard to the RaspberryPi and the LED lightstrip. For future projects utilizing this setup and code, changes could be made using other functions to make the lights flash rather than having the lights flow through the rainbow. 
 
 ![image](https://user-images.githubusercontent.com/83421249/116598108-74344000-a8f4-11eb-9a57-770367ecadfc.png)
-For the physical design component, we used a large water jug and wrapped our LED strip around it. We added "fluff" on top of the LED strip to create the cloud effect. 
+> For the physical design component, we used a large water jug and wrapped our LED strip around it. We added "fluff" on top of the LED strip to create the cloud effect. 
 
 Code
 
@@ -17,7 +17,7 @@ https://github.com/vrsp222/BAE305-Final/blob/332f5c9284461ba1fe67f178d7167a7dcb2
 
 Testing
 
-Since there were many different components of this project, we had to test things separately. To ensure the LED strip was working we plugged it into the wall and watched the lights glow bright. To test and assemble the circuit, we put together a simple blinking code and treated the LED strip as an RGB LED. Once we were able to get all of the colors to flash, we knew that the circuit would function correctly. The code was tested in individual sections as well. We first assembled a code that would make the LED strip flash different colors. With this we found we had to download a variety of libraries and troubleshoot through examples found on GitHub and other resources. We then moved onto the beat detection section. Here we had to ensure the USB microphone could pick up frequencies and have those frequencies stored into an array and made into beats per minute in 3 second increments. Once these sections were in place we had to combine them to make the lights flash in accordance to the beats detected. Then we played around with while loops to ensure the microphone continuously recorded the sound for a whole span of a song. 
+Since there were many different components of this project, we had to test things separately.To ensure the LED strip was working we plugged it into the wall and watched the lights glow bright. To test and assemble the circuit, we put together a simple blinking code and treated the LED strip as an RGB LED. Once we were able to get all of the colors to flash, we knew that the circuit would function correctly. The code was tested in individual sections as well. We first assembled a code that would make the LED strip flash different colors. With this we found we had to download a variety of libraries and troubleshoot through examples found on GitHub and other resources. We then moved onto the beat detection section. Here we had to ensure the USB microphone could record sound to a wav.file and that we could continuously overwrite the wav.file. The beat detector algorithm from Librosa was able to access the wav.file and determine the bpm. Once these sections were in place, we had to combine them to make the lights change color in accordance to the beats detected. We then ensured that the LEDs were referencing the continuously updated bpm variable to determine the rate at which they changed color.
 
 Results
 

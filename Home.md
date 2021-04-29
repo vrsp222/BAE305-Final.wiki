@@ -15,7 +15,7 @@ Code
 
 Testing
 
-Since there were many different components of this project, we had to test things separately. 
+Since there were many different components of this project, we had to test things separately. To ensure the LED strip was working we plugged it into the wall and watched the lights glow bright. To test and assemble the circuit, we put together a simple blinking code and treated the LED strip as an RGB LED. Once we were able to get all of the colors to flash, we knew that the circuit would function correctly. 
 
 Results
 
